@@ -1,0 +1,294 @@
+# idx<TAB>tradução  (\n = quebra de linha; textos iguais no original recebem a mesma tradução)
+5	Porta: voltar para a Amygdala - Gramofone: repetir o minijogo
+7	Contorno
+8	Preto e branco
+9	Quente
+11	Frio
+12	Vermelho
+14	Negativo
+15	Azul
+16	Vibrante
+17	MODO FOTO ATIVADO
+18	Pixelado (128)
+21	Pixelado (256)
+22	Negativo P&B
+23	Dessaturado
+24	Vermelho e ciano
+25	Térmico
+26	Verde
+27	Pixelado (64)
+28	Desenho invertido
+29	Dessaturar
+30	Sépia
+32	FECHAR
+33	ANTERIOR
+34	Nenhuma foto encontrada.
+35	SELECIONAR
+36	ABRIR MODO FOTO
+38	PRÓXIMA
+39	MOSTRAR MOUSE
+40	ÁLBUM
+43	MODO FOTO
+44	APAGAR
+45	VOLTAR
+49	CÂMERA
+50	TROCAR
+53	Foco automático
+55	EFEITOS DE TELA
+56	Granulação
+59	MUDAR ABA
+61	Balanço de cor
+62	DIREITA
+64	Contraste
+65	Filtro
+67	Moldura
+68	Distância de foco
+69	Nitidez
+70	Alinhamento horizontal
+72	Campo de visão
+73	Grade
+74	EXIBIÇÃO
+75	FILTRO
+78	TIRAR FOTO
+79	ESQUERDA
+80	Abertura (f-stop)
+81	Distância de foco
+82	Saturação
+83	Título da foto
+84	Matiz
+85	Gama
+86	PADRÃO
+87	Rotação do personagem
+88	Distância da câmera
+89	Alinhamento vertical
+91	Brilho
+92	CIMA
+93	CORREÇÃO DE COR
+94	Largura do sensor
+95	REDEFINIR VALOR
+96	Intensidade
+97	Inclinação
+99	OCULTAR INTERFACE
+101	Tamanho
+103	Ângulo
+105	BAIXO
+110	Vinheta
+111	MOLDURAS
+112	Renderização
+113	PROFUNDIDADE DE CAMPO
+115	Ocultar personagem
+116	Deslocamento da aberração
+117	Aberração cromática
+118	Desfoque de movimento
+119	Temperatura
+120	Resolução
+122	CÂMERA LIVRE
+137	LIGADO
+142	DESLIGADO
+153	Próximo {1}
+154	{1} Anterior
+155	{0} Continuar
+156	Próximo {0}
+157	{1} Continuar
+158	{0} Anterior
+385	O tutorial necessário ainda não foi concluído
+387	Você não pode realizar essa <Warning>ação</> agora.
+391	O tutorial necessário ainda não foi concluído.
+392	Não concluído
+397	Bloco do Grande Monólito
+400	<Warning>Itens-chave</>, essenciais para avançar no jogo ou para a história, vão <Warning>brilhar à distância</>; sempre <Warning>interaja com esses objetos.</>\n\n"Os segredos sempre se escondem à vista de todos; alguns talvez não brilhem na escuridão."\n
+401	Agachar
+402	Olhar ao redor
+406	Carregar objetos
+407	Movimento básico
+408	Mova a câmera <Warning>mexendo o MOUSE para olhar ao seu redor.</> \nVocê também pode usar a <Warning>tecla Q para espiar pela esquerda e a tecla E para espiar pela direita.</> \n\n"Sempre cuide da sua retaguarda."
+409	<Warning>Tocando</> na estátua você pode <Warning>salvar o jogo</>\n\nNos pesadelos existem algumas salas reservadas ao buscador de pesadelos; elas fazem parte da própria Amygdala.
+412	Segure o <Warning>BOTÃO 3 DO MOUSE para dar zoom com a câmera.</> \n\n"Cuidado com o que você olha."
+413	Interagir com objetos - Secundário
+414	Você pode se agachar apertando o botão <Warning>CTRL ESQUERDO</>; aperte de novo para se levantar.\n\nAgachado, fica mais difícil para os inimigos verem e ouvirem você, mas seus movimentos ficam mais lentos.
+416	Interagir com objetos - Básico
+417	Salto longo
+418	Objetos interativos
+419	Você pode pular para alcançar áreas que normalmente seriam inacessíveis.\n<Warning>BARRA DE ESPAÇO</> para pular.\n\nVocê pode direcionar o pulo com as teclas de movimento <Warning>WASD</>
+421	Use as teclas <Warning>WASD</> para se mover.\nVocê também pode correr com <Warning>SHIFT</> enquanto anda.\n\n"Somos nós que atravessamos os pesadelos, ou é o pesadelo que muda sem parar?"\n
+423	Para seguir em frente você precisa pegar <Warning>O Olho de Luz</>, que fica na área do Juiz Absoluto; assim que você o pegar, estes blocos serão removidos.\n\n"O Olho de Luz é um presente do Grande Monólito; ele dá acesso aos pesadelos e abre caminho pela escuridão"
+426	Dentro dos pesadelos e da Amygdala, você pode encontrar ecos de outras criaturas. Eles costumam aparecer como redes neurais coloridas.\n\nAperte o <Warning>BOTÃO ESQUERDO DO MOUSE</> para <Warning>coletá-los e ouvir esses ecos.</>\n\nEles vão ajudar você a entender melhor tudo o que está acontecendo ao seu redor.
+430	Foco
+431	Pulo
+432	Jogo pausado
+434	Movimento
+435	<Warning>A mira na tela muda de forma quando fica sobre um objeto interativo.</> Aperte o <Warning>BOTÃO ESQUERDO DO MOUSE</> para interagir com os objetos.\n\n"Interagir com o pesadelo talvez seja uma das coisas mais divinas dentro da Amygdala."
+441	Além de pular parado, você também pode pular correndo.\nEnquanto corre com <Warning>SHIFT ESQUERDO</>, pule na direção desejada com a <Warning>BARRA DE ESPAÇO</>.\n
+443	Alguns itens não podem ir para o inventário, mas podem ser carregados pelo mapa.\n\n<Warning>BOTÃO ESQUERDO DO MOUSE</> para pegar o item; aperte de novo para soltá-lo.\n\nCom o item na mão, você também pode arremessá-lo apertando o <Warning>BOTÃO DIREITO DO MOUSE.</>
+444	Sala segura
+454	Ecos
+458	Alguns objetos também podem ser examinados antes de serem coletados. Aperte o <Warning>BOTÃO DIREITO DO MOUSE</> para interagir e examinar objetos.\n\nAlguns objetos do cenário, como portas, podem ter interações secundárias com o <Warning>BOTÃO DIREITO DO MOUSE</>, como inserir uma chave, bater etc.
+460	Pular
+505	<img id="KEY_C" width="32" height="32" stretch=""/>Continuar
+805	Usar
+806	Diário
+807	Descartar
+808	Pegar
+809	Ler texto
+810	Alternar
+811	Fechar
+812	Zoom/Mover
+813	Interagir
+814	Nenhuma nota ainda.
+816	Nome do item
+817	Zoom/Deslizar
+818	Informações do item
+819	Seu personagem vai morrer em breve...
+820	...e o seu computador será o próximo!
+823	Os dados do jogo foram infectados.
+827	Examinar
+832	{0} Anterior
+833	{1} Anterior
+835	Próximo {1}
+836	Próximo {0}
+837	{1}Continuar
+838	{0}Continuar
+844	Trocar
+845	Álbum de fotos
+947	Chave
+949	Todos
+950	Cartão-chave
+976	Armário
+977	Porta
+978	Gaveta
+981	Porta de correr
+984	A Bateria Mokoko é um dispositivo formado por uma ou mais células eletroquímicas com conexões externas, usado para alimentar aparelhos elétricos como lanternas.
+990	Bateria
+993	Ler
+998	A câmera é um instrumento óptico que registra ou captura imagens, que podem ser guardadas no próprio aparelho, transmitidas para outro lugar, ou as duas coisas. As imagens podem ser fotografias isoladas ou sequências de imagens que formam vídeos ou filmes.
+1001	Câmera
+1006	Bateria da câmera
+1014	A Bateria de Lítio Mokoko é pequena e leve. Ela tem as vantagens do íon-lítio: pode ser carregada ou descarregada a qualquer momento sem criar efeito memória. Ou seja, a bateria nunca perde a capacidade de segurar uma carga completa. As baterias de lítio Mokoko têm um microprocessador embutido que calcula com precisão, em minutos, a carga restante.
+1018	A Cameroid é um tipo de câmera que usa filme autorrevelável para criar uma foto revelada quimicamente pouco depois de o retrato ser tirado.
+1026	O Pacote de Filme Cameroid Mokoko é um tipo de filme fotográfico para uso em uma Cameroid. O filme contém os produtos químicos necessários para revelar e fixar a foto, e a Cameroid expõe o filme e inicia a revelação depois que a foto é tirada.
+1035	Pacote de filme Cameroid
+1038	Uma foto revelada de recordação
+1040	Uma foto revelada
+1043	Eu não queria ser a pessoa que tirou esta foto.
+1044	Foto Cameroid
+1056	Hmm... Acho que dá para vender isto por US$ 1.000.000, ou talvez de graça.
+1057	Uma estátua de arte moderna
+1079	A lanterna é uma luz elétrica portátil, de mão. A fonte de luz costuma ser uma lâmpada incandescente ou um diodo emissor de luz (LED). As lanternas servem como fonte de luz em lugares sem energia ou durante quedas de luz.
+1080	Olho da Amygdala - Pode lançar luz nas sombras
+1083	Lanterna
+1084	Olho da Amygdala
+1094	Bastão luminoso
+1099	O bastão luminoso é uma fonte de luz independente e de curta duração. Ele é um tubo de plástico translúcido com substâncias separadas que, quando misturadas, produzem luz por quimioluminescência; por isso não precisa de fonte de energia externa.
+1102	A chave é um dispositivo usado para operar uma fechadura (trancar ou destrancar, por exemplo). Uma chave comum é uma pequena peça de metal com duas partes: o palhetão, ou lâmina, que entra no canal da fechadura e diferencia uma chave da outra, e a cabeça, que fica para fora para que o usuário possa girá-la. Uma chave costuma servir para uma fechadura específica ou para algumas poucas fechaduras com o mesmo segredo, então cada fechadura exige uma chave própria. A chave funciona como um item de segurança para acessar a área trancada: só quem tem a chave certa pode abrir a fechadura e entrar. Os metais mais comuns são latão, latão banhado, alpaca e aço.
+1112	Chave
+1114	Cartão-chave
+1119	Acessar
+1120	O cartão-chave guarda um padrão físico ou digital que o mecanismo da porta aceita antes de liberar a fechadura. Cartões-chave são muito usados em hotéis no lugar de chaves mecânicas. O primeiro uso comercial dos cartões-chave foi para subir e descer a cancela de estacionamentos automáticos, onde os usuários pagavam uma mensalidade.
+1127	O isqueiro é um dispositivo portátil usado para criar uma chama e acender vários materiais combustíveis, como charutos, fogões a gás, fogos de artifício, velas ou cigarros. Ele é formado por um recipiente de metal ou plástico cheio de um fluido inflamável ou de gás liquefeito sob pressão, um meio de ignição para produzir a chama e algum jeito de apagá-la. O isqueiro também pode ser elétrico, usando um arco elétrico ou uma resistência para acender o alvo.
+1131	Isqueiro
+1138	O Fluido de Isqueiro Mokoko mantém seu isqueiro funcionando da melhor forma. O Fluido de Isqueiro Premium Zippo vem em uma lata de 125 ml.
+1139	Fluido de isqueiro
+1152	Os analgésicos controlados são drogas poderosas que interferem na transmissão, pelo sistema nervoso, dos sinais nervosos que percebemos como dor. A maioria dos analgésicos também estimula partes do cérebro ligadas ao prazer. Assim, além de bloquear a dor, eles dão um "barato". Os analgésicos controlados mais fortes se chamam opioides, compostos parecidos com o ópio. Eles são fabricados para agir no sistema nervoso do mesmo jeito que as drogas derivadas da papoula, como a heroína. Os opioides analgésicos mais usados de forma abusiva incluem oxicodona, hidrocodona, meperidina, hidromorfona e propoxifeno.
+1160	Analgésico
+1168	O papel é um material fino produzido prensando fibras úmidas de polpa de celulose, tiradas de madeira, trapos ou capim, e secando-as em folhas flexíveis. É um material versátil com muitos usos, como escrita, impressão, embalagem, limpeza, decoração e vários processos industriais e de construção. O papel é essencial em documentos legais ou não.
+1170	Papel
+1179	Pistola
+1181	O melhor jeito de acertar uns alvos...
+1184	O melhor jeito de matar alguém de quem você não gosta.
+1186	A tocha é uma vara com material combustível em uma das pontas, que é aceso e usado como fonte de luz. As tochas foram usadas ao longo de toda a história e ainda aparecem em procissões, eventos simbólicos e religiosos e em números de malabarismo. Em alguns países, a palavra "torch" também é usada para a lanterna a pilha. Vem do francês antigo "torche", que significa "coisa torcida", daí "tocha feita de estopa torcida mergulhada em cera", provavelmente do latim vulgar *torca, alteração do latim tardio torqua, variante do latim clássico torques, "colar de metal torcido", de torquere, "torcer".
+1189	Tocha
+1202	Óleo de tocha
+1203	Um óleo para lampiões e tochas à base de extratos naturais de Mokoko, só para uso ao ar livre. Ele é usado há muitos anos para espantar insetos e é uma alternativa natural aos repelentes químicos. Serve para todos os tipos de pavio.
+1209	Inserir
+1214	O Video Home System (VHS) é um padrão de gravação de vídeo analógico em fitas cassete para o consumidor comum. Desenvolvido pela Victor Company of Japan (JVC) no começo dos anos 1970, foi lançado no Japão no fim de 1976 e nos Estados Unidos no começo de 1977.
+1225	Carregando...
+1227	Nome do item
+1228	Nome da fase
+1229	Data
+1230	Voltar
+1231	CARREGAR JOGO
+1232	Carregar
+1233	Créditos
+1234	Configurações
+1235	Amygdala ©2024 Stigma Studios. Desenvolvido e publicado por Stigma Studios. Arte das criaturas por Antonino Truisi. Todos os direitos reservados. VERSÃO 2.9.0 "Fluid" | Tradução PT-BR: Flash21
+1236	Sair do jogo
+1238	Agradecimentos especiais
+1239	Sair para o menu principal
+1241	Novo jogo
+1242	Jogo desenvolvido por
+1243	Continuar jogo
+1244	Carregar jogo
+1247	Desenvolvimento e arte das criaturas
+1250	Configurações de vídeo
+1251	Sem bordas
+1252	Alta
+1254	Carregamento rápido
+1255	Qualidade da iluminação global
+1256	Câmera suave
+1257	Padrão
+1258	Pular
+1259	Correr
+1260	Examinar item do inventário
+1261	Baixa
+1262	Porcentagem de tela
+1263	Volume dos efeitos
+1264	Inventário
+1265	Sensibilidade da câmera
+1267	Método de reflexos
+1268	Mover item inspecionado
+1269	Agachar
+1270	Desligado
+1272	Menu principal
+1273	Tela cheia
+1274	Qualidade do sombreamento
+1275	Espaço de tela
+1279	Limite de FPS
+1280	Andar para trás
+1281	Andar para a direita
+1282	Usar
+1285	Método de iluminação global
+1286	Volume geral
+1288	CONFIGURAÇÕES DE JOGABILIDADE
+1289	Ligado
+1291	Desequipar
+1292	Recomendo manter a opção em "Padrão", um bom equilíbrio entre qualidade e desempenho.
+1294	Profundidade de campo
+1295	Volume da música
+1296	Foco / Zoom
+1297	Mostrar FPS
+1300	Janela
+1301	Andar para a esquerda
+1303	Aplicar
+1304	Configurações de jogabilidade
+1310	Qualidade do pós-processamento
+1311	Modo de tela
+1313	Balanço da cabeça
+1314	Qualidade da distância de visão
+1315	Girar objeto
+1317	Andar para frente
+1318	Qualidade das texturas
+1322	Arremessar objeto
+1323	Próximo equipamento / item
+1324	Espiar à direita
+1325	Ilimitado
+1326	Uso alternativo
+1332	Qualidade da vegetação
+1338	Qualidade do antisserrilhamento
+1340	Olho de Luz
+1343	Inverter câmera vertical
+1345	Restaurar padrões
+1346	Qualidade dos reflexos
+1347	Volume dos diálogos
+1348	Resolução da tela
+1351	Espiar à esquerda
+1353	Qualidade das sombras
+1354	Configurações de controle
+1355	Qualidade da névoa volumétrica
+1356	Você pode entrar no modo foto apertando a tecla "P"
+1357	Upscaling temporal
+1358	Inverter câmera horizontal
+1359	Qualidade dos efeitos visuais
+1360	Campo de visão
+1364	Equipamento / item anterior
+1367	BATERIA FRACA!
+1373	adicionado ao inventário.

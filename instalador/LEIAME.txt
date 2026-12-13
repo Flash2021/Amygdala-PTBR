@@ -1,0 +1,48 @@
+AMYGDALA - TRADUÇÃO PT-BR v1.1
+==============================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/Amygdala-PTBR
+
+Jogo original: Amygdala, de Antonino Truisi / Stigma Studios (versão Steam).
+
+O QUE É TRADUZIDO
+- Menu principal, pausa e configurações (vídeo, som, controles).
+- Modo foto e álbum.
+- Inventário, nomes e descrições dos itens.
+- Tutoriais e avisos.
+- Todas as notas, ecos e textos da história.
+- Legendas das cenas, finais e créditos.
+- Aviso inicial e telas de apresentação das criaturas (imagens).
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "Amygdala.exe" (ou clique em Procurar e selecione o executável na
+   pasta do jogo) e clique em Avançar.
+3. Abra o jogo normalmente pela Steam.
+
+A tradução são arquivos extras ("Amygdala-Windows_PTBR_*", na pasta
+Amygdala\Content\Paks do jogo). Nenhum arquivo original é alterado e o
+inglês continua disponível.
+
+PORTUGUÊS OU INGLÊS
+O jogo não tem seletor de idioma. O instalador escolhe o idioma no
+arquivo de configuração do jogo:
+  %LOCALAPPDATA%\Amygdala\Saved\Config\Windows\GameUserSettings.ini
+  [Internationalization]
+  Culture=en-US   -> português
+  Culture=en      -> inglês original
+Para trocar, execute o instalador de novo e marque ou desmarque a opção
+"Deixar o jogo em português". Editar a linha à mão troca só os textos;
+o aviso inicial e os nomes das criaturas são imagens e seguem o
+instalador.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Amygdala - Tradução PT-BR".
+Os arquivos da tradução e a linha do idioma são removidos.
+
+SE A STEAM ATUALIZAR O JOGO
+A tradução continua instalada. Textos que mudarem numa atualização
+aparecem em inglês até a tradução ser ajustada.
