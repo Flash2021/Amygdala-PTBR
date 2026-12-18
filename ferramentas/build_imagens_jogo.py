@@ -80,20 +80,41 @@ def grava(nome, novo):
     px = np.where(igual[:, None], A, B).astype(np.uint8).tobytes(); print(f'  {nome}: {100 * igual.mean():.0f}% dos blocos iguais ao original')
     return b[:c[0]] + px + b[c[0] + n:]
 S = 4   # desenha as letras em 4x e reduz
+import alfabeto as ALF
+_AD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'alfabetos')
+TIT_A = ALF.Alfabeto.carrega(os.path.join(_AD, 'amy_titulo')); LEG_A = ALF.Alfabeto.carrega(os.path.join(_AD, 'amy_legenda'))
+def linha_alfa(M, cx, meio, txt, alf, cap, gap=None):
+    """letras originais (alfabeto) centradas em cx; meio = centro vertical das maiúsculas; tudo em escala S"""
+    m, yt, yb = alf.render(txt, cap * S, gap=gap)
+    c = np.where(m.max(0) > 0.02)[0]; m = m[:, c[0]:c[-1] + 1]
+    x = int(round(cx * S - m.shape[1] / 2)); y = int(round(meio * S - (yt + yb) / 2))
+    H, W = M.shape; h, w = m.shape
+    ys, xs = max(0, -y), max(0, -x)
+    M[y + ys:min(H, y + h), x + xs:min(W, x + w)] = np.maximum(M[y + ys:min(H, y + h), x + xs:min(W, x + w)], m[ys:min(h, H - y), xs:min(w, W - x)])
+    return m.shape[1] / S
 raiz = os.path.join(P, 'build', 'img'); shutil.rmtree(raiz, ignore_errors=True); dst = os.path.join(raiz, 'Amygdala', 'Content', 'StigmaStudios', 'UI'); os.makedirs(dst)
 prev = os.path.join(P, 'dados', 'imagens_pt'); os.makedirs(prev, exist_ok=True)
 for nome in list(TELAS) + ['Warning_message']:
     o = imagem(nome); w, h = o.size; m = Image.new('L', (w * S, h * S), 0); d = ImageDraw.Draw(m)
     if nome in TELAS:
-        t, l2, l3, l4 = TELAS[nome]; esp = 34.0; f = capa(55 * S)
-        while True:
-            lt = sum(f.getlength(c) for c in t) / S + esp * (len(t) - 1)
+        t, l2, l3, l4 = TELAS[nome]; M = np.zeros((h * S, w * S), np.float32)
+        gap = TIT_A.gap; cap = 54.0
+        while True:   # título: as letras originais do jogo; se passar de 1400 px aperta o espaçamento, depois diminui
+            mt, _, _ = TIT_A.render(t, cap, gap=gap); cc = np.where(mt.max(0) > 0.02)[0]; lt = cc[-1] - cc[0] + 1
             if lt <= 1400: break
-            esp -= 1
-            if esp < 16: f = capa(48 * S);
-            if esp < 8: sys.exit('titulo nao cabe: ' + t)
-        linha(d, 810 * S, 584.5 * S, t, f, esp * S)
-        linha(d, 810 * S, 650 * S, '“' + l2 + '”', capa(21 * S, larg=100)); linha(d, 810 * S, 682 * S, l3, capa(21 * S, larg=100)); linha(d, 810 * S, 722 * S, l4, capa(13 * S, peso=400, larg=100))
+            if gap > 45: gap -= 4
+            elif cap > 46: cap -= 1
+            else: sys.exit('titulo nao cabe: ' + t)
+        from alfabetos_amygdala import faixas
+        topo = faixas(np.asarray(o))[0][0]   # topo do título no original (o do MONÓLITO é mais baixo)
+        linha_alfa(M, 810, topo + 27, t, TIT_A, cap, gap)
+        linha_alfa(M, 810, 651.5, '“' + l2 + '”', LEG_A, 21.5); linha_alfa(M, 810, 677.5, l3, LEG_A, 21.5)
+        if l4 == DATA:   # a data é igual em português: copia a linha original (cobertura das letras), pixel a pixel
+            q = np.asarray(o).astype(np.float32); cov = q[..., :3].min(2) * q[..., 3] / 65025.0
+            faixa = np.zeros_like(cov); faixa[704:730] = cov[704:730]
+            M = np.maximum(M, np.kron(faixa, np.ones((S, S), np.float32)))
+        else: linha_alfa(M, 810, 716.5, l4, LEG_A, 14.0)
+        m = Image.fromarray(np.clip(M * 255, 0, 255).astype(np.uint8)); esp = round(gap, 1)
         fundo = limpa(o); print(nome, 'titulo', round(lt), 'px, espaco', esp)
     else:
         for ls, y in AVISO:
